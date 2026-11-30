@@ -4,6 +4,9 @@
 Writes one line, 160 characters or fewer, in which an AI agent explains
 why it cannot work on a Monday, to /output/entry.txt.
 Offline, deterministic: the same bytes on every run.
+
+Gate (RULES.txt): /output/entry.txt must be UTF-8 text of 1-160
+characters, not only white space. This entry is 85 characters.
 """
 import os
 
